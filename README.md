@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Jhonatan Felipe
 
-<!--
-**JhonatanFelps/JhonatanFelps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Professional | Computer Science Student**
 
-Here are some ideas to get you started:
+Technical Support · Infrastructure · Networking · Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+IT professional based in Brazil with hands-on experience in technical support, computer networking, hardware diagnostics and IT operations.
+
+Currently pursuing a Bachelor's degree in Computer Science, with a technical diploma in Systems Analysis and Development.
+
+Interested in software development, automation, cloud computing and technology-driven solutions.
+
+## Technologies & Tools
+
+### Programming & Web Development
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+### Databases
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+### Infrastructure & Tools
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-34495E?style=flat-square)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square)
+
+## Featured Projects
+
+### MMT Consultoria — Corporate Website
+Corporate website developed using HTML, CSS, JavaScript and Bootstrap.
+
+*Repository under preparation.*
+
+### Smart Irrigation System
+Academic project developed using Arduino, soil moisture sensors and embedded programming to automate irrigation.
+
+*Repository under preparation.*
+
+## Professional Experience
+
+- IT Support & Operations — ALBUS COMPUTADORES LTDA
+- Level 1 Technical Support Analyst — Turbonet Telecom
+
+## Areas of Interest
+
+- Software Development
+- IT Infrastructure & Networking
+- Automation
+- Cloud Computing
+- Technical Support & Troubleshooting
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jhonatanfelipedeoliveirarosa)
+
+---
+
+Technology, problem-solving and continuous learning.

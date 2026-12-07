@@ -40,10 +40,37 @@ Interested in software development, automation, cloud computing and technology-d
 
 ## Featured Projects
 
-### MMT Consultoria — Corporate Website
-Corporate website developed using HTML, CSS, JavaScript and Bootstrap.
+### MMT Consultoria — Front-end Web Development
 
-*Repository under preparation.*
+Corporate website developed for a real business, focused on responsive web design, accessibility, user experience and institutional service presentation.
+
+The repository includes the complete front-end source code, responsive layouts, project screenshots, bilingual technical documentation and a publicly accessible live demonstration.
+
+**Technical highlights:**
+
+- Semantic HTML5 structure
+- Responsive web design with CSS3 and Bootstrap
+- JavaScript DOM manipulation and event handling
+- Responsive navigation and mobile menus
+- Interactive scroll-based animations
+- Intersection Observer API
+- Defensive programming practices
+- Client-side form validation
+- Web accessibility and reduced-motion support
+- User Interface and User Experience (UI/UX)
+- Separation of structure, styling and behavior
+- Bilingual technical documentation (PT-BR / EN)
+- Deployment through GitHub Pages
+
+**Technologies:** HTML5, CSS3, JavaScript, Bootstrap, Git and GitHub.
+
+**Status:** Published and publicly accessible. The contact form operates in demonstration mode without sending or storing user data.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/JhonatanFelps/mmt-consultoria-website)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-0078D4?style=flat-square&logo=googlechrome&logoColor=white)](https://jhonatanfelps.github.io/mmt-consultoria-website/)
+
+---
 
 ### Smart Irrigation System — Embedded Systems & Automation
 

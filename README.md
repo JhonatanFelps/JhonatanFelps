@@ -45,10 +45,28 @@ Corporate website developed using HTML, CSS, JavaScript and Bootstrap.
 
 *Repository under preparation.*
 
-### Smart Irrigation System
-Academic project developed using Arduino, soil moisture sensors and embedded programming to automate irrigation.
+### Smart Irrigation System — Embedded Systems & Automation
 
-*Repository under preparation.*
+Arduino-based academic project focused on automated irrigation, soil moisture monitoring and servo motor control.
+
+The repository includes the original source code, a refactored firmware version, academic documentation, system architecture diagrams and bilingual technical documentation.
+
+**Technical highlights:**
+
+- Finite State Machine (FSM)
+- Non-blocking programming with millis()
+- Analog sensor reading and averaging
+- Servo motor control
+- Irrigation timeout protection
+- Configurable moisture thresholds
+- LCD monitoring and serial diagnostics
+
+**Technologies:** Arduino, C/C++, Embedded Systems and Automation.
+
+**Status:** Academic prototype. Refactored firmware pending compilation, simulation and hardware validation.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/JhonatanFelps/smart-irrigation-system)
+
 
 ## Professional Experience
 
